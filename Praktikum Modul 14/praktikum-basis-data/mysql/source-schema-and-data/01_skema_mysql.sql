@@ -1,0 +1,1 @@
+-- Letakkan script skema database bank_sampah_digital (dari Modul 13) di file ini.
