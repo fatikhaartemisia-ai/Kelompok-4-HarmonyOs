@@ -1,1 +1,0 @@
--- 02_tabel.sql: Definisi tambahan / struktur tabel
